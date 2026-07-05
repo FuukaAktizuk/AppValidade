@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leitor de Código de Barras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>CADASTRO DE NOVOS PRODUTOS</h1>
+
+    <div class="container">
+        <div class="toggle-switch">
+
+            <label for="mercearia">Mercearia</label>
+            <input type="radio" name="modo" id="mercearia" value="mercearia" checked>
+
+            <input type="radio" name="modo" id="pereciveis" value="pereciveis">
+            <label for="pereciveis">Perecíveis</label>
+
+            <span class="slider"></span>
+
+        </div>
+    </div>
+
+    <br>
+
+    <select id="divisao">
+        <option value="" disabled selected>Selecione a divisão</option>
+        <optgroup id="mercearia-group">
+            <option value="liquida">Líquida</option>
+            <option value="limpeza">Limpeza/Descartáveis</option>
+            <option value="complementar">Merc. Complementar</option>
+            <option value="perfumaria">Perfumaria</option>
+            <option value="basica">Mercearia Básica</option>
+        </optgroup>
+    </select>
+
+    <div id="camera"></div>
+
+    <button id="startBtn">Iniciar Leitura</button>
+
+    <h3>Resultado:</h3>
+    <input type="text" id="resultado" readonly>
+    <p style="color: red;">Antes de inserir, confira se o código está correto.</p>
+
+    <br>
+
+    <button id="enviar">Inserir</button>
+    <button id="salvar">Finalizar</button>
+
+    <script src="https://unpkg.com/quagga/dist/quagga.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
